@@ -1,0 +1,10 @@
+console.log("Backend started");
+
+const express = require("express");
+const app = express();
+
+app.get("/", (req, res) => {
+  res.send("Smart CMDB Backend");
+});
+
+app.listen(5000);

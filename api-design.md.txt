@@ -1,0 +1,3 @@
+GET /ci
+POST /ci
+GET /graph

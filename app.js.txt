@@ -1,0 +1,10 @@
+function App() {
+  return (
+    <div>
+      <h1>Smart CMDB Visualizer</h1>
+      <p>Frontend UI placeholder</p>
+    </div>
+  );
+}
+
+export default App;

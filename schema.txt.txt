@@ -1,0 +1,15 @@
+Smart CMDB Database Design
+
+Tables / Collections:
+
+1. CI (Configuration Items)
+- id
+- name
+- type
+- status
+- owner
+
+2. Relationships
+- source_id
+- target_id
+- relation_type
